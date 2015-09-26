@@ -1,4 +1,4 @@
-This package implements a tracker of visual point features. It's based on <a href="http://docs.opencv.org/modules/features2d/doc/features2d.html" target="_blank"> OpenCV feature2d framework</a> (detectors, description extractors and matchers). It can use ORB or BRISK features. Tracks are output in a single timestamped message, as a list of (x,y) current pixel location and the Id corresponding to each one.
+This package implements a tracker of visual point features. It's based on <a href="http://docs.opencv.org/modules/features2d/doc/features2d.html" target="_blank"> OpenCV feature2d framework</a> (detectors, description extractors and matchers). It can use ORB or BRISK features. Tracks are published in a single timestamped message, as an array of (x,y) image locations, as well as the corresponding Id for each of them.
 
 ![point_tracker_node.png"](http://www.beta-robots.com/gitHubImgs/point_tracker_node.png)
 
