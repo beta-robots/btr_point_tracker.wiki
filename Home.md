@@ -23,7 +23,7 @@ Make the package:
 $ catkin_make --only-pkg-with-deps btr_point_tracker
 ```
 
-### Point Tracker configuration
+### Configuration
 Configuration through a *.yaml file, with the following parameters ( which are mainly inherited from the [opencv features2D framework](http://docs.opencv.org/modules/features2d/doc/features2d.html) ):
 * verbose_mode: Sets verbose execution.
 * min_features: Minimum number of features, used by ORB detector [#].
